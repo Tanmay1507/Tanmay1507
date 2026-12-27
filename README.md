@@ -23,20 +23,20 @@ I am a detail-oriented developer who loves building and containerizing applicati
 
 ### 📂 Featured Work
 
-* [cite_start]**Speech-to-Text GUI:** Built a Python interface for Indian languages using Google Cloud API[cite: 18, 20].
-* [cite_start]**AI Voice Assistant:** Integrated various APIs for a smarter task-automation experience[cite: 22].
-* [cite_start]**Personal Portfolio:** A Django-based project to centralize my work and skills.
-* [cite_start]**Chrome Extension:** A Chrome extension that customized you chrome landing page .
+* **Speech-to-Text GUI:** Built a Python interface for Indian languages using Google Cloud API.
+* **AI Voice Assistant:** Integrated various APIs for a smarter task-automation experience.
+* **Personal Portfolio:** A Django-based project to centralize my work and skills.
+* **Chrome Extension:** A Chrome extension that customized you chrome landing page .
 ---
 
 ### 💼 Professional Snapshot
 
-- [cite_start]🏢 **Internship:** Software Engineer Intern at **Sumago Infotech**, working on Python projects and debugging[cite: 13, 15, 16].
-- [cite_start]🏫 **Education:** Pursuing B.Tech in CS; hold a Diploma in Computer Engineering (2024)[cite: 6, 7].
-- [cite_start]📍 **Location:** Based in India[cite: 2].
+- 🏢 **Internship:** Software Engineer Intern at **Sumago Infotech**, working on Python projects and debugging.
+- 🏫 **Education:** Pursuing B.Tech in CS; hold a Diploma in Computer Engineering (2024).
+- 📍 **Location:** Based in India.
 
 ---
 
 ### 📫 Let's Connect
-- [cite_start][LinkedIn Profile](https://linkedin.com/in/tanmay-wagh-5033b8391) [cite: 2]
-- [cite_start]**Email:** twagh2101@gmail.com [cite: 2]
+- [LinkedIn Profile](https://linkedin.com/in/tanmay-wagh-5033b8391) 
+- **Email:** twagh2101@gmail.com 
